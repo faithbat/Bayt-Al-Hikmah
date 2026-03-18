@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .input {
+    @apply w-full rounded-md border border-ink-200 dark:border-ink-600
+           bg-white dark:bg-ink-700
+           text-ink-800 dark:text-ink-100
+           text-xs px-3 py-1.5
+           focus:outline-none focus:ring-1 focus:ring-gold-400
+           placeholder:text-ink-300 dark:placeholder:text-ink-500
+           transition-colors;
+  }
+  .btn-primary {
+    @apply rounded-md bg-gold-500 hover:bg-gold-600 text-white font-medium transition-colors;
+  }
+  .btn-ghost {
+    @apply rounded-md border border-ink-200 dark:border-ink-600
+           text-ink-600 dark:text-ink-400
+           hover:bg-ink-50 dark:hover:bg-ink-700 transition-colors;
+  }
+}
+
+.font-arabic { font-family: 'Amiri', serif; }
+
+/* Leaflet z-index fix for Next.js */
+.leaflet-pane         { z-index: 1 !important; }
+.leaflet-top,
+.leaflet-bottom       { z-index: 2 !important; }
+
+::-webkit-scrollbar       { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #ccc8bb; border-radius: 999px; }
+.dark ::-webkit-scrollbar-thumb { background: #3b3935; }
